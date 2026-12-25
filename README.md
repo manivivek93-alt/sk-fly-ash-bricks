@@ -1,1 +1,0 @@
-# sk-fly-ash-bricks
